@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T02:01:42",
+  "generated_at": "2026-12-03T06:57:50",
   "cycle_start": "2026-07-13",
   "goal": 40000.0,
-  "total_db": 9336.97,
-  "progress_pct": 23.3,
-  "remaining": 30663.03,
-  "deal_count": 131,
+  "total_db": 9394.97,
+  "progress_pct": 23.5,
+  "remaining": 30605.03,
+  "deal_count": 134,
   "segments": {
     "vermittlungen": {
       "n": 7,
@@ -14,10 +14,10 @@
       "missing_db": 0
     },
     "sonstige_rest": {
-      "n": 97,
-      "db": 6890.46,
-      "value": 7583.0,
-      "missing_db": 4
+      "n": 100,
+      "db": 6948.46,
+      "value": 7670.0,
+      "missing_db": 5
     },
     "online_anzeigen": {
       "n": 27,
@@ -177,20 +177,27 @@
       "sonstige_rest": 0.0,
       "online_anzeigen": 1075.0,
       "total": 1075.0
+    },
+    {
+      "week": "W49",
+      "vermittlungen": 0.0,
+      "sonstige_rest": 58.0,
+      "online_anzeigen": 0.0,
+      "total": 58.0
     }
   ],
   "process": {
-    "activities_total": 726,
-    "deals_created_total": 757,
+    "activities_total": 729,
+    "deals_created_total": 759,
     "deals_by_status": {
-      "open": 388,
-      "won": 129,
+      "open": 387,
+      "won": 132,
       "lost": 240
     },
     "conversion": {
-      "to_deal_pct": 104.3,
-      "to_won_pct": 17.8,
-      "win_rate_pct": 35.0,
+      "to_deal_pct": 104.1,
+      "to_won_pct": 18.1,
+      "win_rate_pct": 35.5,
       "definition": "to_deal = Sonstige-Deals neu ÷ CS-Ansprachen; to_won = gewonnen ÷ CS-Ansprachen; win_rate = gewonnen ÷ (gewonnen+verloren). Kein 1:1-Matching — Kalenderwochen-Näherung."
     },
     "weekly_activities": [
@@ -276,7 +283,7 @@
       },
       {
         "week": "W49",
-        "count": 1
+        "count": 4
       }
     ],
     "weekly_deals": [
@@ -373,8 +380,8 @@
       },
       {
         "week": "W42",
-        "open": 16,
-        "won": 5,
+        "open": 15,
+        "won": 6,
         "lost": 13,
         "total": 34
       },
@@ -423,9 +430,9 @@
       {
         "week": "W49",
         "open": 0,
-        "won": 0,
+        "won": 2,
         "lost": 0,
-        "total": 0
+        "total": 2
       }
     ],
     "weekly_conversion": [
@@ -537,9 +544,9 @@
         "week": "W42",
         "activities": 59,
         "deals_created": 34,
-        "won": 5,
+        "won": 6,
         "to_deal_pct": 57.6,
-        "to_won_pct": 8.5
+        "to_won_pct": 10.2
       },
       {
         "week": "W43",
@@ -591,11 +598,11 @@
       },
       {
         "week": "W49",
-        "activities": 1,
-        "deals_created": 0,
-        "won": 0,
-        "to_deal_pct": 0.0,
-        "to_won_pct": 0.0
+        "activities": 4,
+        "deals_created": 2,
+        "won": 2,
+        "to_deal_pct": 50.0,
+        "to_won_pct": 50.0
       }
     ]
   },
