@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T06:57:50",
+  "generated_at": "2026-12-04T14:40:48",
   "cycle_start": "2026-07-13",
   "goal": 40000.0,
-  "total_db": 9394.97,
-  "progress_pct": 23.5,
-  "remaining": 30605.03,
-  "deal_count": 134,
+  "total_db": 9423.97,
+  "progress_pct": 23.6,
+  "remaining": 30576.03,
+  "deal_count": 135,
   "segments": {
     "vermittlungen": {
       "n": 7,
@@ -14,9 +14,9 @@
       "missing_db": 0
     },
     "sonstige_rest": {
-      "n": 100,
-      "db": 6948.46,
-      "value": 7670.0,
+      "n": 101,
+      "db": 6977.46,
+      "value": 7699.0,
       "missing_db": 5
     },
     "online_anzeigen": {
@@ -181,23 +181,23 @@
     {
       "week": "W49",
       "vermittlungen": 0.0,
-      "sonstige_rest": 58.0,
+      "sonstige_rest": 87.0,
       "online_anzeigen": 0.0,
-      "total": 58.0
+      "total": 87.0
     }
   ],
   "process": {
-    "activities_total": 729,
-    "deals_created_total": 759,
+    "activities_total": 730,
+    "deals_created_total": 760,
     "deals_by_status": {
       "open": 387,
-      "won": 132,
+      "won": 133,
       "lost": 240
     },
     "conversion": {
       "to_deal_pct": 104.1,
-      "to_won_pct": 18.1,
-      "win_rate_pct": 35.5,
+      "to_won_pct": 18.2,
+      "win_rate_pct": 35.7,
       "definition": "to_deal = Sonstige-Deals neu ÷ CS-Ansprachen; to_won = gewonnen ÷ CS-Ansprachen; win_rate = gewonnen ÷ (gewonnen+verloren). Kein 1:1-Matching — Kalenderwochen-Näherung."
     },
     "weekly_activities": [
@@ -283,7 +283,7 @@
       },
       {
         "week": "W49",
-        "count": 4
+        "count": 5
       }
     ],
     "weekly_deals": [
@@ -430,9 +430,9 @@
       {
         "week": "W49",
         "open": 0,
-        "won": 2,
+        "won": 3,
         "lost": 0,
-        "total": 2
+        "total": 3
       }
     ],
     "weekly_conversion": [
@@ -598,11 +598,11 @@
       },
       {
         "week": "W49",
-        "activities": 4,
-        "deals_created": 2,
-        "won": 2,
-        "to_deal_pct": 50.0,
-        "to_won_pct": 50.0
+        "activities": 5,
+        "deals_created": 3,
+        "won": 3,
+        "to_deal_pct": 60.0,
+        "to_won_pct": 60.0
       }
     ]
   },
