@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:40:48",
+  "generated_at": "2026-12-05T15:30:29",
   "cycle_start": "2026-07-13",
   "goal": 40000.0,
   "total_db": 9423.97,
@@ -187,7 +187,7 @@
     }
   ],
   "process": {
-    "activities_total": 730,
+    "activities_total": 731,
     "deals_created_total": 760,
     "deals_by_status": {
       "open": 387,
@@ -195,7 +195,7 @@
       "lost": 240
     },
     "conversion": {
-      "to_deal_pct": 104.1,
+      "to_deal_pct": 104.0,
       "to_won_pct": 18.2,
       "win_rate_pct": 35.7,
       "definition": "to_deal = Sonstige-Deals neu ÷ CS-Ansprachen; to_won = gewonnen ÷ CS-Ansprachen; win_rate = gewonnen ÷ (gewonnen+verloren). Kein 1:1-Matching — Kalenderwochen-Näherung."
@@ -283,7 +283,7 @@
       },
       {
         "week": "W49",
-        "count": 5
+        "count": 6
       }
     ],
     "weekly_deals": [
@@ -598,11 +598,11 @@
       },
       {
         "week": "W49",
-        "activities": 5,
+        "activities": 6,
         "deals_created": 3,
         "won": 3,
-        "to_deal_pct": 60.0,
-        "to_won_pct": 60.0
+        "to_deal_pct": 50.0,
+        "to_won_pct": 50.0
       }
     ]
   },
