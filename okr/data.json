@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:01:43",
+  "generated_at": "2026-12-17T12:50:38",
   "cycle_start": "2026-07-13",
   "goal": 40000.0,
   "total_db": 9481.97,
@@ -201,17 +201,17 @@
     }
   ],
   "process": {
-    "activities_total": 733,
-    "deals_created_total": 764,
+    "activities_total": 732,
+    "deals_created_total": 762,
     "deals_by_status": {
-      "open": 387,
+      "open": 381,
       "won": 137,
-      "lost": 240
+      "lost": 244
     },
     "conversion": {
-      "to_deal_pct": 104.2,
+      "to_deal_pct": 104.1,
       "to_won_pct": 18.7,
-      "win_rate_pct": 36.3,
+      "win_rate_pct": 36.0,
       "definition": "to_deal = Sonstige-Deals neu ÷ CS-Ansprachen; to_won = gewonnen ÷ CS-Ansprachen; win_rate = gewonnen ÷ (gewonnen+verloren). Kein 1:1-Matching — Kalenderwochen-Näherung."
     },
     "weekly_activities": [
@@ -233,7 +233,7 @@
       },
       {
         "week": "W33",
-        "count": 32
+        "count": 31
       },
       {
         "week": "W34",
@@ -339,10 +339,10 @@
       },
       {
         "week": "W33",
-        "open": 2,
+        "open": 1,
         "won": 13,
         "lost": 5,
-        "total": 20
+        "total": 19
       },
       {
         "week": "W34",
@@ -444,10 +444,10 @@
       },
       {
         "week": "W48",
-        "open": 269,
+        "open": 264,
         "won": 6,
-        "lost": 1,
-        "total": 276
+        "lost": 5,
+        "total": 275
       },
       {
         "week": "W49",
@@ -506,11 +506,11 @@
       },
       {
         "week": "W33",
-        "activities": 32,
-        "deals_created": 20,
+        "activities": 31,
+        "deals_created": 19,
         "won": 13,
-        "to_deal_pct": 62.5,
-        "to_won_pct": 40.6
+        "to_deal_pct": 61.3,
+        "to_won_pct": 41.9
       },
       {
         "week": "W34",
@@ -627,9 +627,9 @@
       {
         "week": "W48",
         "activities": 3,
-        "deals_created": 276,
+        "deals_created": 275,
         "won": 6,
-        "to_deal_pct": 9200.0,
+        "to_deal_pct": 9166.7,
         "to_won_pct": 200.0
       },
       {
