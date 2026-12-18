@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T12:50:38",
+  "generated_at": "2026-12-18T12:29:32",
   "cycle_start": "2026-07-13",
   "goal": 40000.0,
-  "total_db": 9481.97,
-  "progress_pct": 23.7,
-  "remaining": 30518.03,
-  "deal_count": 139,
+  "total_db": 9849.53,
+  "progress_pct": 24.6,
+  "remaining": 30150.47,
+  "deal_count": 141,
   "segments": {
     "vermittlungen": {
       "n": 7,
@@ -14,9 +14,9 @@
       "missing_db": 0
     },
     "sonstige_rest": {
-      "n": 105,
-      "db": 7035.46,
-      "value": 8257.0,
+      "n": 107,
+      "db": 7403.02,
+      "value": 8655.0,
       "missing_db": 7
     },
     "online_anzeigen": {
@@ -195,23 +195,23 @@
     {
       "week": "W51",
       "vermittlungen": 0.0,
-      "sonstige_rest": 29.0,
+      "sonstige_rest": 396.56,
       "online_anzeigen": 0.0,
-      "total": 29.0
+      "total": 396.56
     }
   ],
   "process": {
     "activities_total": 732,
-    "deals_created_total": 762,
+    "deals_created_total": 764,
     "deals_by_status": {
-      "open": 381,
-      "won": 137,
-      "lost": 244
+      "open": 373,
+      "won": 139,
+      "lost": 252
     },
     "conversion": {
-      "to_deal_pct": 104.1,
-      "to_won_pct": 18.7,
-      "win_rate_pct": 36.0,
+      "to_deal_pct": 104.4,
+      "to_won_pct": 19.0,
+      "win_rate_pct": 35.5,
       "definition": "to_deal = Sonstige-Deals neu ÷ CS-Ansprachen; to_won = gewonnen ÷ CS-Ansprachen; win_rate = gewonnen ÷ (gewonnen+verloren). Kein 1:1-Matching — Kalenderwochen-Näherung."
     },
     "weekly_activities": [
@@ -444,9 +444,9 @@
       },
       {
         "week": "W48",
-        "open": 264,
+        "open": 256,
         "won": 6,
-        "lost": 5,
+        "lost": 13,
         "total": 275
       },
       {
@@ -466,9 +466,9 @@
       {
         "week": "W51",
         "open": 0,
-        "won": 1,
+        "won": 3,
         "lost": 0,
-        "total": 1
+        "total": 3
       }
     ],
     "weekly_conversion": [
@@ -651,8 +651,8 @@
       {
         "week": "W51",
         "activities": 0,
-        "deals_created": 1,
-        "won": 1,
+        "deals_created": 3,
+        "won": 3,
         "to_deal_pct": null,
         "to_won_pct": null
       }
